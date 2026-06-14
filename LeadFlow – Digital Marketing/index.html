@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>LeadFlow — Digital Marketing & Lead Generation</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts: Playfair Display (display) + DM Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       NAVIGATION
+  ═══════════════════════════════════════════ -->
+  <header class="nav-header">
+    <div class="container nav-inner">
+      <a href="#" class="logo">Lead<span>Flow</span></a>
+      <nav class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#traffic">Traffic Sources</a>
+        <a href="#capture">Get a Quote</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#capture" class="nav-cta">Start Free</a>
+      </nav>
+      <!-- Mobile hamburger (CSS-driven) -->
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <!-- Mobile menu -->
+    <nav class="mobile-menu" id="mobileMenu">
+      <a href="#services" onclick="closeMobileMenu()">Services</a>
+      <a href="#traffic" onclick="closeMobileMenu()">Traffic Sources</a>
+      <a href="#capture" onclick="closeMobileMenu()">Get a Quote</a>
+      <a href="#dashboard" onclick="closeMobileMenu()">Dashboard</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ═══════════════════════════════════════════
+         HERO SECTION
+    ═══════════════════════════════════════════ -->
+    <section class="hero" id="home">
+      <div class="hero-bg-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+      </div>
+      <div class="container hero-content">
+        <span class="hero-eyebrow">Full-Funnel Digital Marketing</span>
+        <h1 class="hero-headline">
+          Turn Visitors Into<br/>
+          <em>Qualified Leads</em>
+        </h1>
+        <p class="hero-sub">
+          LeadFlow combines paid advertising precision with organic SEO authority to fill your pipeline with high-intent prospects — automatically scored and ready for your sales team.
+        </p>
+        <div class="hero-actions">
+          <a href="#capture" class="btn btn-primary">Capture Your First Lead</a>
+          <a href="#services" class="btn btn-ghost">See How It Works</a>
+        </div>
+        <!-- Urgency bar -->
+        <p class="urgency-text">
+          <span class="urgency-dot"></span>
+          Only <strong>7 onboarding slots</strong> available this month — act before they fill up.
+        </p>
+        <!-- Social proof strip -->
+        <div class="hero-stats">
+          <div class="stat"><span class="stat-num">14,200+</span><span class="stat-label">Leads Generated</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><span class="stat-num">340%</span><span class="stat-label">Avg. ROI</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><span class="stat-num">98%</span><span class="stat-label">Client Retention</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         SERVICES SECTION
+    ═══════════════════════════════════════════ -->
+    <section class="services" id="services">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">What We Do</span>
+          <h2>End-to-End Growth Services</h2>
+          <p>Every channel, every tactic — unified under one roof for seamless funnel management.</p>
+        </div>
+        <div class="services-grid">
+
+          <!-- Service 1 -->
+          <div class="service-card">
+            <div class="service-icon icon-paid">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <h3>Paid Search (PPC)</h3>
+            <p>Google Ads campaigns engineered for maximum quality score and lowest cost-per-lead. Keyword research, ad copy testing, and bid optimisation included.</p>
+            <ul class="service-bullets">
+              <li>Google Search &amp; Display</li>
+              <li>Conversion tracking setup</li>
+              <li>A/B ad creative testing</li>
+            </ul>
+          </div>
+
+          <!-- Service 2 -->
+          <div class="service-card service-card--featured">
+            <span class="card-badge">Most Popular</span>
+            <div class="service-icon icon-social">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            </div>
+            <h3>Social Media Ads</h3>
+            <p>Instagram, Facebook, and LinkedIn campaigns with precision audience targeting. Lookalike audiences, retargeting funnels, and creative direction included.</p>
+            <ul class="service-bullets">
+              <li>Audience research &amp; segmentation</li>
+              <li>Scroll-stopping creative assets</li>
+              <li>Retargeting &amp; lookalike audiences</li>
+            </ul>
+          </div>
+
+          <!-- Service 3 -->
+          <div class="service-card">
+            <div class="service-icon icon-seo">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+            </div>
+            <h3>SEO &amp; Content Marketing</h3>
+            <p>Long-term organic rankings through technical SEO, content clusters, and backlink acquisition. We build authority that compounds over time.</p>
+            <ul class="service-bullets">
+              <li>Technical SEO audit &amp; fixes</li>
+              <li>Pillar page &amp; cluster strategy</li>
+              <li>Monthly performance reports</li>
+            </ul>
+          </div>
+
+          <!-- Service 4 -->
+          <div class="service-card">
+            <div class="service-icon icon-email">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 7L2 7"/></svg>
+            </div>
+            <h3>Email Lead Nurturing</h3>
+            <p>Automated drip sequences that move prospects from cold to conversion. CRM integration, segmentation, and personalisation at scale.</p>
+            <ul class="service-bullets">
+              <li>Welcome &amp; nurture sequences</li>
+              <li>Behavioural trigger emails</li>
+              <li>CRM sync &amp; lead scoring</li>
+            </ul>
+          </div>
+
+          <!-- Service 5 -->
+          <div class="service-card">
+            <div class="service-icon icon-analytics">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </div>
+            <h3>Analytics &amp; Reporting</h3>
+            <p>Custom dashboards that surface the metrics that matter. Attribution modelling ensures you know exactly which channel drives the most revenue.</p>
+            <ul class="service-bullets">
+              <li>GA4 &amp; GTM setup</li>
+              <li>Multi-touch attribution</li>
+              <li>Weekly KPI summaries</li>
+            </ul>
+          </div>
+
+          <!-- Service 6 -->
+          <div class="service-card">
+            <div class="service-icon icon-cro">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 20V10M18 20V4M6 20v-4"/></svg>
+            </div>
+            <h3>Conversion Rate Optimisation</h3>
+            <p>Landing page testing, heatmap analysis, and funnel diagnostics that systematically lift your conversion rate month-over-month.</p>
+            <ul class="service-bullets">
+              <li>A/B &amp; multivariate testing</li>
+              <li>Heatmap &amp; session recording</li>
+              <li>Form &amp; CTA optimisation</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         TRAFFIC SOURCE SIMULATION
+    ═══════════════════════════════════════════ -->
+    <section class="traffic" id="traffic">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Traffic Intelligence</span>
+          <h2>Paid &amp; Organic Channels at a Glance</h2>
+          <p>A live simulation of how prospects reach your landing page through multiple touchpoints.</p>
+        </div>
+
+        <!-- ── Paid Ads ── -->
+        <div class="traffic-block">
+          <div class="traffic-label traffic-label--paid">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+            Paid Advertising
+          </div>
+          <div class="ad-cards">
+
+            <div class="ad-card ad-card--google">
+              <div class="ad-card-header">
+                <span class="ad-source">Ad · google.com</span>
+                <span class="ad-metric clicks">↑ 1,240 Clicks</span>
+              </div>
+              <h4 class="ad-title">Grow Your Business with Expert Lead Generation</h4>
+              <p class="ad-url">leadflow.com › services › lead-generation</p>
+              <p class="ad-desc">Discover proven strategies to attract high-quality leads and boost your revenue. Free strategy call included. Trusted by 500+ businesses.</p>
+              <div class="ad-footer">
+                <span class="ad-badge">Google Search Ad</span>
+                <span class="ad-stat">CTR 4.8% · CPC ₹42</span>
+              </div>
+            </div>
+
+            <div class="ad-card ad-card--instagram">
+              <div class="ad-card-header">
+                <span class="ad-source">Sponsored · Instagram</span>
+                <span class="ad-metric visitors">👁 8,300 Impressions</span>
+              </div>
+              <div class="ig-visual">
+                <div class="ig-visual-inner">
+                  <p class="ig-headline">Double your leads<br/><strong>in 90 days</strong></p>
+                  <span class="ig-cta-btn">Learn More →</span>
+                </div>
+              </div>
+              <p class="ad-desc" style="margin-top:12px">Full-funnel digital marketing for growing brands. Paid + organic strategies that scale.</p>
+              <div class="ad-footer">
+                <span class="ad-badge ig-badge">Instagram Ad</span>
+                <span class="ad-stat">Reach 6,100 · ₹0.38 CPM</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- ── Organic / SEO ── -->
+        <div class="traffic-block">
+          <div class="traffic-label traffic-label--organic">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+            Organic / SEO Content
+          </div>
+          <div class="blog-cards">
+
+            <div class="blog-card">
+              <div class="blog-meta">
+                <span class="blog-tag">SEO Strategy</span>
+                <span class="blog-read">7 min read</span>
+              </div>
+              <h4>10 B2B Lead Generation Tactics That Actually Work in 2025</h4>
+              <p>From gated content to LinkedIn outreach, these field-tested tactics are driving consistent pipeline for service businesses across industries…</p>
+              <div class="blog-footer">
+                <span class="blog-stat">🔍 Rank #2 · 3,800 visits/mo</span>
+                <a href="#" class="blog-link">Read Article →</a>
+              </div>
+            </div>
+
+            <div class="blog-card">
+              <div class="blog-meta">
+                <span class="blog-tag">Paid Ads</span>
+                <span class="blog-read">5 min read</span>
+              </div>
+              <h4>Google Ads vs Meta Ads: Which Platform Delivers Cheaper Leads?</h4>
+              <p>We ran ₹2 lakh in parallel ad spend across both platforms for 60 days. Here's exactly what the data revealed about cost per lead and conversion quality…</p>
+              <div class="blog-footer">
+                <span class="blog-stat">🔍 Rank #4 · 2,100 visits/mo</span>
+                <a href="#" class="blog-link">Read Article →</a>
+              </div>
+            </div>
+
+            <div class="blog-card">
+              <div class="blog-meta">
+                <span class="blog-tag">Conversion</span>
+                <span class="blog-read">6 min read</span>
+              </div>
+              <h4>How We Reduced Our Client's Lead Capture Form Abandonment by 63%</h4>
+              <p>Small UX changes on a single landing page resulted in a dramatic drop in form exits. We break down every change, the reasoning, and the results…</p>
+              <div class="blog-footer">
+                <span class="blog-stat">🔍 Rank #1 · 5,200 visits/mo</span>
+                <a href="#" class="blog-link">Read Article →</a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         TESTIMONIALS
+    ═══════════════════════════════════════════ -->
+    <section class="testimonials" id="testimonials">
+      <div class="container">
+        <div class="section-header section-header--light">
+          <span class="section-tag section-tag--light">Client Results</span>
+          <h2>Real Outcomes, Real Businesses</h2>
+        </div>
+        <div class="testimonial-grid">
+
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p>"LeadFlow's paid campaign strategy reduced our cost-per-lead from ₹380 to ₹112 within the first six weeks. The team is data-driven and genuinely accountable."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar avatar-1">NR</div>
+              <div>
+                <strong>Nandita Rao</strong>
+                <span>Head of Growth · Finstack Technologies</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p>"We were getting traffic but zero conversions. After LeadFlow's CRO overhaul and SEO work, our form submissions tripled in three months. Highly recommended."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar avatar-2">AM</div>
+              <div>
+                <strong>Arjun Mehta</strong>
+                <span>Founder · ClearBooks SaaS</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="stars">★★★★☆</div>
+            <p>"The monthly reports are exceptionally clear. I finally understand which channels are worth investing in. The SEO content strategy alone brought in 40 inbound leads last quarter."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar avatar-3">SP</div>
+              <div>
+                <strong>Sneha Pillai</strong>
+                <span>Marketing Director · Lumaris Consulting</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         CONVERSION OPTIMISATION SECTION
+    ═══════════════════════════════════════════ -->
+    <section class="conversion" id="conversion">
+      <div class="container">
+        <div class="conversion-inner">
+          <div class="conversion-text">
+            <span class="section-tag">Why LeadFlow</span>
+            <h2>Built to Maximise Every Rupee of Ad Spend</h2>
+            <div class="benefit-list">
+              <div class="benefit-item">
+                <span class="benefit-check">✓</span>
+                <div>
+                  <strong>Dedicated strategist</strong> assigned within 24 hours of onboarding
+                </div>
+              </div>
+              <div class="benefit-item">
+                <span class="benefit-check">✓</span>
+                <div>
+                  <strong>Full funnel visibility</strong> — from first click to closed deal
+                </div>
+              </div>
+              <div class="benefit-item">
+                <span class="benefit-check">✓</span>
+                <div>
+                  <strong>No lock-in contracts</strong> — month-to-month with transparent billing
+                </div>
+              </div>
+              <div class="benefit-item">
+                <span class="benefit-check">✓</span>
+                <div>
+                  <strong>Weekly check-ins</strong> with live dashboard access at all times
+                </div>
+              </div>
+              <div class="benefit-item">
+                <span class="benefit-check">✓</span>
+                <div>
+                  <strong>Lead quality guarantee</strong> — low-quality leads never count toward targets
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="conversion-cta-box">
+            <p class="cta-box-tag">Limited Availability</p>
+            <h3>Book Your Free Strategy Call</h3>
+            <p>Speak with a growth expert who'll audit your current funnel and map a 90-day lead generation roadmap — at no cost.</p>
+            <a href="#capture" class="btn btn-primary btn-full">Claim Free Strategy Call</a>
+            <p class="cta-slots">
+              <span class="urgency-dot"></span>
+              <strong>3 slots remaining</strong> for June 2025 onboarding
+            </p>
+            <div class="trust-badges">
+              <span>🔒 No credit card</span>
+              <span>⚡ Same-day response</span>
+              <span>📊 Tailored roadmap</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         LEAD CAPTURE FORM
+    ═══════════════════════════════════════════ -->
+    <section class="capture" id="capture">
+      <div class="container">
+        <div class="capture-inner">
+          <div class="capture-text">
+            <span class="section-tag">Get Started</span>
+            <h2>Request a Free Consultation</h2>
+            <p>Fill in your details and a LeadFlow strategist will reach out within one business day to discuss your growth goals.</p>
+            <div class="capture-perks">
+              <div class="perk"><span>🎯</span> Personalised channel strategy</div>
+              <div class="perk"><span>📋</span> Free funnel audit report</div>
+              <div class="perk"><span>💬</span> No sales pressure, just advice</div>
+            </div>
+          </div>
+
+          <div class="form-card">
+            <form id="leadForm" novalidate>
+              <!-- Name -->
+              <div class="form-group">
+                <label for="fname">Full Name <span class="req">*</span></label>
+                <input type="text" id="fname" placeholder="e.g. Priya Sharma" autocomplete="name"/>
+                <span class="field-error" id="fnameErr"></span>
+              </div>
+              <!-- Email -->
+              <div class="form-group">
+                <label for="femail">Work Email <span class="req">*</span></label>
+                <input type="email" id="femail" placeholder="you@company.com" autocomplete="email"/>
+                <span class="field-error" id="femailErr"></span>
+              </div>
+              <!-- Phone -->
+              <div class="form-group">
+                <label for="fphone">Phone Number <span class="req">*</span></label>
+                <input type="tel" id="fphone" placeholder="10-digit mobile number" autocomplete="tel" maxlength="10"/>
+                <span class="field-error" id="fphoneErr"></span>
+              </div>
+              <!-- Submit -->
+              <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+                Submit &amp; Request Call
+              </button>
+              <p class="form-note">We respect your privacy. Your data is never sold or shared.</p>
+            </form>
+            <!-- Success message (hidden by default) -->
+            <div class="form-success" id="formSuccess">
+              <div class="success-icon">✓</div>
+              <h4>You're on the list!</h4>
+              <p>We've received your enquiry and will be in touch within one business day.</p>
+              <button class="btn btn-ghost btn-sm" id="submitAnotherBtn">Submit another enquiry</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         LEAD DASHBOARD
+    ═══════════════════════════════════════════ -->
+    <section class="dashboard" id="dashboard">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Lead Management</span>
+          <h2>Captured Leads Dashboard</h2>
+          <p>All submissions are stored locally and scored automatically. No duplicates are recorded.</p>
+        </div>
+
+        <!-- Dashboard summary cards -->
+        <div class="dash-summary">
+          <div class="dash-card">
+            <span class="dash-num" id="statTotal">0</span>
+            <span class="dash-label">Total Leads</span>
+          </div>
+          <div class="dash-card">
+            <span class="dash-num dash-high" id="statHigh">0</span>
+            <span class="dash-label">High Quality</span>
+          </div>
+          <div class="dash-card">
+            <span class="dash-num dash-med" id="statMed">0</span>
+            <span class="dash-label">Medium Quality</span>
+          </div>
+          <div class="dash-card">
+            <span class="dash-num dash-low" id="statLow">0</span>
+            <span class="dash-label">Low Quality</span>
+          </div>
+        </div>
+
+        <!-- Table -->
+        <div class="table-wrapper">
+          <div class="table-toolbar">
+            <span id="tableCount">0 leads captured</span>
+            <button class="btn btn-ghost btn-sm danger-btn" id="clearLeadsBtn">Clear All Leads</button>
+          </div>
+          <table class="leads-table">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Phone</th>
+                <th>Lead Quality</th>
+              </tr>
+            </thead>
+            <tbody id="leadsTableBody">
+              <!-- Rows injected by JS -->
+            </tbody>
+          </table>
+          <!-- Empty state -->
+          <div class="table-empty" id="tableEmpty">
+            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            <p>No leads yet. Fill in the form above to capture your first lead.</p>
+          </div>
+        </div>
+
+        <!-- Quality Legend -->
+        <div class="quality-legend">
+          <h4>Lead Quality Scoring Logic</h4>
+          <div class="legend-items">
+            <div class="legend-item">
+              <span class="badge badge-high">High</span>
+              <span>Valid email format <strong>+</strong> exactly 10-digit phone number</span>
+            </div>
+            <div class="legend-item">
+              <span class="badge badge-med">Medium</span>
+              <span>One of email or phone is valid</span>
+            </div>
+            <div class="legend-item">
+              <span class="badge badge-low">Low</span>
+              <span>Both email and phone fail validation</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#" class="logo">Lead<span>Flow</span></a>
+        <p>Full-funnel digital marketing that turns traffic into revenue.</p>
+      </div>
+      <div class="footer-links">
+        <strong>Company</strong>
+        <a href="#services">Services</a>
+        <a href="#testimonials">Case Studies</a>
+        <a href="#capture">Contact</a>
+      </div>
+      <div class="footer-links">
+        <strong>Resources</strong>
+        <a href="#traffic">Blog</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#">Privacy Policy</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 LeadFlow Digital. All rights reserved. &nbsp;|&nbsp; Bengaluru, India</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
